@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Player piano song lookup: Contact</title>
+<meta name="description" content="What the player-piano-sync program does, and how to reach whoever runs it.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <div><h1>Player piano song lookup</h1><p>About the program called player-piano-sync</p></div>
+</header>
+
+<div class="card">
+  <strong>Is it causing a problem?</strong> Email <a href="mailto:gv-support@lutsch.us?subject=player-piano-sync">gv-support@lutsch.us</a>
+  and put “player-piano-sync” in the subject. We'll fix it or turn it off.
+</div>
+
+<h2>What it is</h2>
+<p>player-piano-sync is part of the software for pianos that play themselves. It runs on a private home server, keeps a library of MIDI songs, and sends them to the pianos.</p>
+
+<h2>What it asks for</h2>
+<p>When a song is added, it looks up the title, composer, year and genre on <a href="https://musicbrainz.org">MusicBrainz</a>, and sometimes a cover from the <a href="https://coverartarchive.org">Cover Art Archive</a>. It keeps the answers, so it doesn't ask about the same song again unless someone wants a new search.</p>
+<p>It sends at most one request per second, one at a time. When a service is busy or unavailable, it waits at least a minute, and longer each time, before it tries again.</p>
+</main>
+</body>
+</html>
