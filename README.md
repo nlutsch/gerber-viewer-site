@@ -1,1 +1,1 @@
-Support and privacy pages for the Gerber Viewer app, served with GitHub Pages.
+Support and privacy pages for the Gerbera app, served with GitHub Pages.
